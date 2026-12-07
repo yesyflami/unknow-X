@@ -6,7 +6,7 @@
 
 **<a href="README.en.md">English</a> | 简体中文**
 
-<a href="https://github.com/yesyflami/unknow-X/releases/download/v1.3.1/unknow-X.zip">⬇️ 下载插件</a>
+<a href="https://github.com/yesyflami/unknow-X/releases/download/v1.3.2/unknow-X.zip">⬇️ 下载插件</a>
 
 <p><strong>一个用于 X（原 Twitter）网页端更改本地显示的账号名与头像的浏览器扩展应用<br>适用于 Chrome 和 Edge</strong></p>
 
@@ -25,7 +25,7 @@
 
 ## 安装
 
-1. 点击上方的<a href="https://github.com/yesyflami/unknow-X/releases/download/v1.3.1/unknow-X.zip">下载插件</a>并解压 `unknow-X.zip`。
+1. 点击上方的<a href="https://github.com/yesyflami/unknow-X/releases/download/v1.3.2/unknow-X.zip">下载插件</a>并解压 `unknow-X.zip`。
 2. 打开浏览器地址栏，粘贴下面对应的地址：
 
    **Chrome**
